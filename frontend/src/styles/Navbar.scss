@@ -1,0 +1,110 @@
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.navbar-brand {
+    h2 {
+        margin: 0;
+        color: white;
+        font-size: 24px;
+        font-weight: 700;
+    }
+}
+
+.navbar-links {
+    display: flex;
+    gap: 8px;
+
+    .nav-link {
+        padding: 10px 20px;
+        margin: 10px;
+        color: rgba(255, 255, 255, 0.9);
+        text-decoration: none;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: background-color 0.3s, color 0.3s;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        &.active {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+    }
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .username {
+        color: white;
+        font-weight: 500;
+    }
+
+    .logout-btn {
+        padding: 8px 16px;
+        background-color: rgba(255, 255, 255, 0.2);
+        color: white;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 6px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+        }
+    }
+}
+
+// Responsive
+@media (max-width: 768px) {
+    .navbar-container {
+        padding: 0 15px;
+        flex-direction: column;
+        height: auto;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        gap: 15px;
+    }
+
+    .navbar-brand h2 {
+        font-size: 20px;
+    }
+
+    .navbar-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .navbar-user {
+        width: 100%;
+        justify-content: space-between;
+
+        .logout-btn {
+            flex: 1;
+            max-width: 120px;
+        }
+    }
+}
